@@ -1,0 +1,8 @@
+CSBank logo folder
+------------------
+Put your logo here as  logo.png  (or logo.gif)  and restart the app.
+- PNG or GIF only (Tkinter reads these without extra packages).
+- About 200 x 200 pixels or larger, transparent background works best.
+- The app shrinks big images automatically to fit the sidebar.
+- If there is no file named "logo", the first .png/.gif found in this folder is used.
+- If the folder is empty, the app shows the text "CSBank" instead.
