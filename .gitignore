@@ -1,9 +1,0 @@
-__pycache__/
-*.pyc
-data/accounts.json
-data/accounts.json.tmp
-data/backups/
-.vscode/
-.idea/
-*.zip
-data/passports/
