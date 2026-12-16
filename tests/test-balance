@@ -1,0 +1,34 @@
+"""Tests for Balance Inquiry. Owner: Task 5."""
+import unittest
+from decimal import Decimal
+
+from csbank.accounts import new_store
+from csbank.balance import balance_statement, get_balance
+from csbank.deposit import deposit
+from csbank.errors import AccountNotFoundError
+from tests.helpers import make_account
+
+
+class TestBalance(unittest.TestCase):
+    def setUp(self):
+        self.store = new_store()
+        make_account(self.store, "Aminata Sesay", "1200")
+
+    def test_get_balance(self):
+        self.assertEqual(get_balance(self.store, "CSB1000001"), Decimal("1200.00"))
+
+    def test_balance_after_deposit(self):
+        deposit(self.store, "CSB1000001", "300")
+        self.assertEqual(get_balance(self.store, "CSB1000001"), Decimal("1500.00"))
+
+    def test_statement_text(self):
+        self.assertEqual(balance_statement(self.store, "CSB1000001"),
+                         "Aminata Sesay (CSB1000001) - Balance: Le 1,200.00")
+
+    def test_unknown_account(self):
+        with self.assertRaises(AccountNotFoundError):
+            get_balance(self.store, "CSB5")
+
+
+if __name__ == "__main__":
+    unittest.main()
