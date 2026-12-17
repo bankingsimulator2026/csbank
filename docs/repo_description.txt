@@ -1,1 +1,4 @@
-CSBank (Computer Science Bank): a Python 3 bank account simulator with account creation, deposits, withdrawals, balance inquiry, atomic transfers, dated transaction history and JSON backup. Tkinter GUI and console app, with full unit tests. Built by nine collaborators using Git and pull requests. University of Makeni, CS3122, Group Six, 2026-2027..
+CSBank (Computer Science Bank): a Python 3 bank account simulator with account creation,
+deposits, withdrawals, balance inquiry, atomic transfers, dated transaction history and JSON backup.
+Tkinter GUI and console app, with full unit tests. Built by nine collaborators using Git and
+ pull requests. University of Makeni, CS3122, Group Six, 2026-2027..

@@ -1,0 +1,195 @@
+Welcome to CSBank - Computer Science Bank
+
+=== CSBank Menu ===
+1. Create account
+2. Deposit
+3. Withdraw
+4. Balance inquiry
+5. Transfer
+6. Transaction history
+7. Backup data (JSON copy)
+8. List accounts
+0. Exit
+Choose an option: Fields marked * are required.
+* First name: * Last name: * Sex (Male/Female): * Address: * Phone number:   Email (optional, press Enter to skip): * NIN (9 letters/digits): * Account type (Savings/Current/Fixed Deposit): * Passport photo - path of the JPG/PNG image file:   Opening balance (Enter for 0): Account created successfully:
+Account number : CSB1000001
+Account type   : Savings
+Name           : Aminata Sesay (Female)
+Address        : 12 Station Road, Makeni
+Phone          : +23276123456
+Email          : aminata@example.com
+NIN            : *****4567
+Passport photo : passports/CSB1000001.png
+Balance        : Le 5,000.00
+
+=== CSBank Menu ===
+1. Create account
+2. Deposit
+3. Withdraw
+4. Balance inquiry
+5. Transfer
+6. Transaction history
+7. Backup data (JSON copy)
+8. List accounts
+0. Exit
+Choose an option: Fields marked * are required.
+* First name: * Last name: * Sex (Male/Female): * Address: * Phone number:   Email (optional, press Enter to skip): * NIN (9 letters/digits): * Account type (Savings/Current/Fixed Deposit): * Passport photo - path of the JPG/PNG image file:   Opening balance (Enter for 0): Account created successfully:
+Account number : CSB1000002
+Account type   : Current
+Name           : Mohamed Bangura (Male)
+Address        : 5 Rogbaneh Road, Freetown
+Phone          : 076555111
+Email          : (not provided)
+NIN            : *****4321
+Passport photo : passports/CSB1000002.png
+Balance        : Le 1,000.00
+
+=== CSBank Menu ===
+1. Create account
+2. Deposit
+3. Withdraw
+4. Balance inquiry
+5. Transfer
+6. Transaction history
+7. Backup data (JSON copy)
+8. List accounts
+0. Exit
+Choose an option: Fields marked * are required.
+* First name: * Last name: * Sex (Male/Female): * Address: * Phone number:   Email (optional, press Enter to skip): * NIN (9 letters/digits): * Account type (Savings/Current/Fixed Deposit): * Passport photo - path of the JPG/PNG image file:   Opening balance (Enter for 0): Error: NIN must be exactly 9 letters or digits (no symbols).
+
+=== CSBank Menu ===
+1. Create account
+2. Deposit
+3. Withdraw
+4. Balance inquiry
+5. Transfer
+6. Transaction history
+7. Backup data (JSON copy)
+8. List accounts
+0. Exit
+Choose an option: Fields marked * are required.
+* First name: * Last name: * Sex (Male/Female): * Address: * Phone number:   Email (optional, press Enter to skip): * NIN (9 letters/digits): * Account type (Savings/Current/Fixed Deposit): * Passport photo - path of the JPG/PNG image file:   Opening balance (Enter for 0): Error: Passport photo file was not found: docs/missing_photo.png
+
+=== CSBank Menu ===
+1. Create account
+2. Deposit
+3. Withdraw
+4. Balance inquiry
+5. Transfer
+6. Transaction history
+7. Backup data (JSON copy)
+8. List accounts
+0. Exit
+Choose an option: Account number: Amount to deposit: Deposit successful. New balance: Le 7,500.50
+
+=== CSBank Menu ===
+1. Create account
+2. Deposit
+3. Withdraw
+4. Balance inquiry
+5. Transfer
+6. Transaction history
+7. Backup data (JSON copy)
+8. List accounts
+0. Exit
+Choose an option: Account number: Amount to withdraw: Error: Insufficient funds. Available balance is Le 7,500.50.
+
+=== CSBank Menu ===
+1. Create account
+2. Deposit
+3. Withdraw
+4. Balance inquiry
+5. Transfer
+6. Transaction history
+7. Backup data (JSON copy)
+8. List accounts
+0. Exit
+Choose an option: Account number: Amount to withdraw: Error: Amount must be greater than zero.
+
+=== CSBank Menu ===
+1. Create account
+2. Deposit
+3. Withdraw
+4. Balance inquiry
+5. Transfer
+6. Transaction history
+7. Backup data (JSON copy)
+8. List accounts
+0. Exit
+Choose an option: From account number: To account number: Amount to transfer: Transfer successful. Source balance: Le 6,000.50 | Destination balance: Le 2,500.00
+
+=== CSBank Menu ===
+1. Create account
+2. Deposit
+3. Withdraw
+4. Balance inquiry
+5. Transfer
+6. Transaction history
+7. Backup data (JSON copy)
+8. List accounts
+0. Exit
+Choose an option: From account number: To account number: Amount to transfer: Error: Source and destination accounts must be different.
+
+=== CSBank Menu ===
+1. Create account
+2. Deposit
+3. Withdraw
+4. Balance inquiry
+5. Transfer
+6. Transaction history
+7. Backup data (JSON copy)
+8. List accounts
+0. Exit
+Choose an option: Account number: Aminata Sesay (CSB1000001) - Balance: Le 6,000.50
+
+=== CSBank Menu ===
+1. Create account
+2. Deposit
+3. Withdraw
+4. Balance inquiry
+5. Transfer
+6. Transaction history
+7. Backup data (JSON copy)
+8. List accounts
+0. Exit
+Choose an option: Account number: Date/Time            Type                      Amount            Balance  Note
+------------------------------------------------------------------------------------
+2026-12-16 02:51:19  TRANSFER_IN          Le 1,500.00        Le 2,500.00  Transfer from CSB1000001
+2026-12-16 02:51:19  OPENING              Le 1,000.00        Le 1,000.00  Account opened
+
+=== CSBank Menu ===
+1. Create account
+2. Deposit
+3. Withdraw
+4. Balance inquiry
+5. Transfer
+6. Transaction history
+7. Backup data (JSON copy)
+8. List accounts
+0. Exit
+Choose an option: Backup saved: /tmp/demo/backups/accounts_20261216_025119.json
+
+=== CSBank Menu ===
+1. Create account
+2. Deposit
+3. Withdraw
+4. Balance inquiry
+5. Transfer
+6. Transaction history
+7. Backup data (JSON copy)
+8. List accounts
+0. Exit
+Choose an option: CSB1000001  Aminata Sesay                    Le 6,000.50
+CSB1000002  Mohamed Bangura                  Le 2,500.00
+
+=== CSBank Menu ===
+1. Create account
+2. Deposit
+3. Withdraw
+4. Balance inquiry
+5. Transfer
+6. Transaction history
+7. Backup data (JSON copy)
+8. List accounts
+0. Exit
+Choose an option: Thank you for banking with CSBank. Goodbye!
